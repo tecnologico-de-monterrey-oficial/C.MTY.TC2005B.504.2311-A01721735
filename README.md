@@ -4,4 +4,4 @@
 # Nombre Completo:
 # Nombre Corto:
 # Matrícula:
-# Equipo: 
+# Equipo: Kiwi
