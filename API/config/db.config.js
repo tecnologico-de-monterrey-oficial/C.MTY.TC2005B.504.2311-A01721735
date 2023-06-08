@@ -2,5 +2,5 @@ module.exports = {
     HOST: "localhost", // dirección de servidor MYSQL
     USER: "root",
     PASSWORD: "REDACTED",
-    DB: "vidaplena"
+    DB: "dbvidaplenabien"
   };
