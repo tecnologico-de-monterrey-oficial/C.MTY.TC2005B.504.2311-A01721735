@@ -2,16 +2,26 @@ import { Form, Button } from "react-bootstrap";
 import { useEffect, useState } from "react";
 import { useSelector, useDispatch } from "react-redux";
 import {
-  changeName,
-  changeLastName,
-  changeEmail,
-  changeBirthDate,
-  changeArchdiocese,
-  changeArchdioceseId,
-  changeZoneId, 
-  changeDeaneryId,
-  changeChurchId,
-  resetPamValues,
+  changeName, 
+    changeLastName, 
+    changeGenderId,
+    changeEmail, 
+    changeBirthDate, 
+    changeBelongsToArchdiocese,
+    changeRoleId,
+    changePhone,
+    changeCountry,
+    changeState,
+    changeCity,
+    changeAddress1,
+    changeAddress2,
+    changeZipCode,
+    changeDeceasedDate,
+    changeGuardianId,
+    changeDoctorId,
+    changePamGroupId,
+    changePam, 
+    resetPamValues,
   useAddPamMutation,
   useEditPamMutation,
   useFetchGroupArchdiocesesQuery,
@@ -27,13 +37,13 @@ function ManagePam() {
   const [mode, setMode] = useState("add");
   const dispatch = useDispatch();
   const navigate = useNavigate();
-  const { name, last_name, email, birth_date, archdiocese, archdiocese_id, zone_id, deanery_id, church_id } =
+  const { first_name, last_name,gender_id, email, birth_date, role_id, belongs_to_archdiocese, phone, country,state,city,address_1,address_2,zip_code,deceased_date,guardian_id,doctor_id,pam_group } =
     useSelector((state) => state.pam);
   const [addPam, resultsAdd] = useAddPamMutation();
   const [editPam, resultsEdit] = useEditPamMutation();
   const dataArchdioceses = useFetchGroupArchdiocesesQuery();
   const [archdioceses, setArchdioceses] = useState([]);
-  const dataZones = useFetchGroupDataQuery(archdiocese_id);
+  const dataZones = useFetchGroupDataQuery();
   const [zones, setZones] = useState([]);
   const dataDeaneries = useFetchGroupDataQuery(zone_id);
   const [deaneries, setDeaneries] = useState([]);

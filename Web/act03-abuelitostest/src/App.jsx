@@ -21,6 +21,7 @@ import SarcF from './components/SarcF';
 import CFS from './components/CFS';
 import Katz from './components/Katz';
 import LWB from './components/LWB';
+import EditRegistro from './components/EditRegistro';
 
 
 
@@ -33,7 +34,7 @@ function App() {
           <Route path="/" element={<Abuelitos />} />
           <Route path="/pams" element={<PersonasAdultasMayores />} />
           <Route path="/pams/add" element={<ManagePam />} />
-          <Route path="/pams/edit/:pam_id" element={<ManagePam />} />
+          <Route path="/pams/edit/:pam_id" element={<EditRegistro />} />
           <Route path="/Afectivo" element={<Afectivo />} />
           <Route path="/Contacto" element={<Contacto />} />
           <Route path="/Funcional" element={<Funcional />} />

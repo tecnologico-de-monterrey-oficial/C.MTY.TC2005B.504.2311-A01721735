@@ -40,8 +40,10 @@ function PersonasAdultasMayores() {
               <th>Apellido</th>
               <th>Correo</th>
               <th>Fecha de Nacimiento</th>
+              <th>Pais</th>
+              <th>Estado</th>
               <th>
-                <Link to="/pams/add">
+                <Link to="/registro">
                 <Button variant="success">
                   <AiFillFileAdd />
                 </Button>
@@ -73,7 +75,7 @@ function PersonasAdultasMayores() {
                         last_name: pam.last_name,
                         email: pam.email,
                         birth_date: pam.birth_date,
-                        archdiocese: pam.archdiocese,
+                        belongs_to_archdiocese: pam.belongs_to_archdiocese,
                         archdiocese_id: pam.archdiocese_id,
                         zone_id: pam.zone_id,
                         deanery_id: pam.deanery_id,

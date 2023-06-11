@@ -6,18 +6,27 @@ import { deaneryApi } from "./apis/deaneryApi";
 import { zoneApi } from "./apis/zoneApi";
 import { groupApi } from "./apis/groupApi";
 import {
-    pamReducer,
-    changeName,
-    changeLastName,
-    changeEmail,
-    changeBirthDate,
-    changeArchdioceseId,
-    changeZoneId,
-    changeArchdiocese,
-    changeDeaneryId,
-    changeChurchId,
-    changePam,
+    changeName, 
+    changeLastName, 
+    changeGenderId,
+    changeEmail, 
+    changeBirthDate, 
+    changeBelongsToArchdiocese,
+    changeRoleId,
+    changePhone,
+    changeCountry,
+    changeState,
+    changeCity,
+    changeAddress1,
+    changeAddress2,
+    changeZipCode,
+    changeDeceasedDate,
+    changeGuardianId,
+    changeDoctorId,
+    changePamGroupId,
+    changePam, 
     resetPamValues,
+    pamReducer
 } from "./slices/pamSlice";
 
 
@@ -44,17 +53,26 @@ setupListeners(store.dispatch);
 
 export { 
     store,
-    changeName,
-    changeLastName,
-    changeEmail,
-    changeBirthDate,
-    changeArchdiocese,
-    changeArchdioceseId,
-    changeZoneId,
-    changeDeaneryId,
-    changeChurchId,
-    changePam,
-    resetPamValues
+    changeName, 
+    changeLastName, 
+    changeGenderId,
+    changeEmail, 
+    changeBirthDate, 
+    changeBelongsToArchdiocese,
+    changeRoleId,
+    changePhone,
+    changeCountry,
+    changeState,
+    changeCity,
+    changeAddress1,
+    changeAddress2,
+    changeZipCode,
+    changeDeceasedDate,
+    changeGuardianId,
+    changeDoctorId,
+    changePamGroupId,
+    changePam, 
+    resetPamValues 
 }
 export { 
     useFetchPamsQuery, 
