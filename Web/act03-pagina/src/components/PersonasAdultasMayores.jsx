@@ -90,6 +90,10 @@ function PersonasAdultasMayores() {
                         doctor_id: pam.doctor_id,
                         belongs_to_archdiocese: pam.belongs_to_archdiocese,
                         pam_group_id: pam.pam_group_id,
+                        archdiocese_id: pam.archdiocese_id,
+                        zone_id: pam.zone_id,
+                        deanery_id: pam.deanery_id,
+                        church_id: pam.church_id,
                         
                       }
                     )}}
